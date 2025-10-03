@@ -1,0 +1,7 @@
+CREATE TABLE X(x number(3));
+
+INSERT INTO X (x) VALUES (2);
+COMMIT;
+
+SELECT * FROM X;
+
